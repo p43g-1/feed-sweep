@@ -29,6 +29,10 @@
         {
           "version": "1.3.1",
           "update_link": "https://p43g-1.github.io/feed-sweep/feed-sweep-1.3.1.xpi"
+        },
+        {
+          "version": "1.3.2",
+          "update_link": "https://p43g-1.github.io/feed-sweep/feed-sweep-1.3.2.xpi"
         }
       ]
     }
